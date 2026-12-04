@@ -6,4 +6,4 @@
 @keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(960px)}}.drift{animation-name:drift;animation-timing-function:linear;animation-iteration-count:infinite}
 @keyframes bird{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-4px)}}.bird{animation:bird 6s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}.sway{animation:sway 5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><text x="8" y="13" style="font-family:'Special Gothic',sans-serif;font-size:13px;fill:#6B6B6B">Reading</text></svg>
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><text x="71.3" y="13" style="font-family:'Special Gothic',sans-serif;font-size:13px;fill:#6B6B6B">Reading</text></svg>
