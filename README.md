@@ -14,4 +14,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/signoff-dark.svg"><img src="assets/signoff-light.svg" alt="A daisy and ⌘Z" width="76" align="right"></picture>
 <a href="https://www.linkedin.com/in/nickjpratt/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" alt="LinkedIn" width="28"></picture></a>
 <a href="https://nickpratt.design"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-website-dark.svg"><img src="assets/icon-website-light.svg" alt="nickpratt.design" width="20"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://nickpratt.design/api/nyc-time?mode=dark"><img src="https://nickpratt.design/api/nyc-time" alt="Located in New York City" width="300"></picture>
 </p>
