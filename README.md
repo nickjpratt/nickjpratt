@@ -1,13 +1,8 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Nick Pratt. Product designer who ships." width="100%"></picture>
-
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-listening-dark.svg"><img src="assets/label-listening-light.svg" alt="Listening to" width="32%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-reading-dark.svg"><img src="assets/label-reading-light.svg" alt="Reading" width="32%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-streak-dark.svg"><img src="assets/label-streak-light.svg" alt="Shipping streak" width="32%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-listening-dark.svg"><img src="assets/label-listening-light.svg" alt="Listening to" width="30%"></picture>
 <br>
-<a href="https://open.spotify.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=hxpfhfjn75d5zdx2nu5p0ngrk&cover_image=true&theme=natemoo-re&show_offline=false&interchange=true&bar_color=7FC28E"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=hxpfhfjn75d5zdx2nu5p0ngrk&cover_image=true&theme=natemoo-re&show_offline=false&interchange=true&bar_color=5F8F6B" alt="What I'm listening to on Spotify" width="32%" align="top"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/book-dark.svg"><img src="assets/book-light.svg" alt="The Mom Test by Rob Fitzpatrick" width="32%" align="top"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="Shipping streak" width="32%" align="top"></picture>
+<a href="https://open.spotify.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=hxpfhfjn75d5zdx2nu5p0ngrk&cover_image=true&theme=natemoo-re&show_offline=false&interchange=true&bar_color=7FC28E"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=hxpfhfjn75d5zdx2nu5p0ngrk&cover_image=true&theme=natemoo-re&show_offline=false&interchange=true&bar_color=5F8F6B" alt="What I'm listening to on Spotify" width="49%" align="center"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="Shipping streak" width="49%" align="center"></picture>
 </p>
 
 <p>
